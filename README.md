@@ -1,2 +1,12 @@
-# index.html
-It's my dfrist Repository in on github
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NASIRS</title>
+</head>
+<body>
+  <h1>Hello, I’m Na$r 👋</h1>
+  <p>I’m  learning web development.</p>
+</body>
+</html>
